@@ -428,6 +428,7 @@ const caseStudies = [
         title: 'Tools & Platforms',
         paragraphs: ['The tech stack I worked with day-to-day to run acquisition, automation, and analytics:'],
         tags: [
+          'Braze',
           'Intrack & Mautic (Marketing Automation)',
           'Metrix (Attribution & Marketing Automation)',
           'Firebase',
@@ -1249,6 +1250,7 @@ export default function PortfolioContent() {
               { src: '/images/certifications/google-analytics-certification.png', alt: 'Google Analytics Certification' },
               { src: '/images/certifications/ga4-linkedin-learning.png', alt: 'Google Analytics 4 (GA4) Essential Training — LinkedIn Learning' },
               { src: '/images/certifications/semrush-ai-powered-marketer.png', alt: 'Semrush Academy — Become an AI-Powered Marketer Certificate' },
+              { src: '/images/certifications/brevo-marketing-automation.png', alt: 'Brevo Academy — Certified Marketing Automation Expert' },
             ].map((cert, i) => (
               <Reveal key={cert.src} delay={i * 80}>
                 <div className="relative bg-white rounded-2xl shadow-lg border border-gray-100 overflow-hidden transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
